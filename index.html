@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8eee9">
+  <title>Un pequeño lugar para ti ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="gate" id="gate">
+    <div class="gate-card">
+      <div class="tiny-heart">♡</div>
+      <p class="eyebrow">UN LUGAR HECHO PARA TI</p>
+      <h1>Hola, bonita.</h1>
+      <p class="muted">Hay algo que quiero que veas.<br>Pero primero, una pequeña pregunta…</p>
+      <form id="password-form">
+        <label class="sr-only" for="password">Contraseña</label>
+        <input id="password" type="password" placeholder="Nuestra contraseña" autocomplete="off" required>
+        <button class="button" type="submit">Entrar <span>♡</span></button>
+        <p class="error" id="password-error" aria-live="polite"></p>
+      </form>
+      <p class="gate-foot">Hecho con cariño, solo para ti.</p>
+    </div>
+  </div>
+
+  <main id="site" class="hidden">
+    <header class="topbar">
+      <a class="brand" href="#inicio">para ti <span>♡</span></a>
+      <nav>
+        <a href="#historia">Nuestra historia</a>
+        <a href="#fotos">Recuerdos</a>
+        <a href="#cartas">Cartitas</a>
+        <a href="#disculpas">Algo importante</a>
+      </nav>
+      <button class="music-button" id="music-button" aria-label="Reproducir música">♫ <span id="music-label">Nuestra canción</span></button>
+    </header>
+
+    <section class="hero" id="inicio">
+      <div class="hero-glow"></div>
+      <p class="eyebrow">UN DETALLE PARA RECORDARTE</p>
+      <h1>De todas las casualidades,<br><em>me quedo contigo.</em></h1>
+      <p class="hero-copy">No sabía muy bien cómo guardar tantas cosas bonitas,<br>así que decidí hacerles un pequeño lugar.</p>
+      <a class="round-link" href="#historia" aria-label="Descubrir la página">↓</a>
+      <span class="hero-date">CON CARIÑO, SIEMPRE.</span>
+    </section>
+
+    <section class="intro section" id="historia">
+      <p class="eyebrow">01 — NUESTRA HISTORIA</p>
+      <h2>Un montón de pequeños momentos<br><em>que significan muchísimo.</em></h2>
+      <div class="timeline">
+        <article class="moment"><span class="moment-dot"></span><p class="moment-date">EL COMIENZO</p><h3>Cuando todo empezó</h3><p>Aquí puedes contar cómo se conocieron o qué recuerdas de esos primeros días. Ese detalle que quizá parece pequeño, pero que para ti lo significa todo.</p></article>
+        <article class="moment"><span class="moment-dot"></span><p class="moment-date">UN RECUERDO FAVORITO</p><h3>Un día que guardo conmigo</h3><p>Escribe sobre una salida, una conversación, una risa o cualquier momento que te gustaría volver a vivir.</p></article>
+        <article class="moment"><span class="moment-dot"></span><p class="moment-date">HOY</p><h3>Y todavía quedan tantos momentos</h3><p>No sé qué nos espera más adelante, pero me gusta pensar que todavía tenemos muchas historias por escribir.</p></article>
+      </div>
+    </section>
+
+    <section class="gallery-section section" id="fotos">
+      <p class="eyebrow">02 — PEDACITOS DE NOSOTROS</p>
+      <h2>Pequeños recuerdos,<br><em>grandes razones para sonreír.</em></h2>
+      <p class="section-note">Cambia estas imágenes por sus fotografías favoritas.</p>
+      <div class="gallery">
+        <figure><img src="assets/fotos/recuerdo-1.jpg" alt="Nuestro recuerdo 1"><figcaption>Ese día que no quiero olvidar.</figcaption></figure>
+        <figure><img src="assets/fotos/recuerdo-2.jpg" alt="Nuestro recuerdo 2"><figcaption>Contigo, hasta lo simple es especial.</figcaption></figure>
+        <figure><img src="assets/fotos/recuerdo-3.jpg" alt="Nuestro recuerdo 3"><figcaption>Uno de mis momentos favoritos.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="letters section" id="cartas">
+      <p class="eyebrow">03 — UNAS PALABRAS PARA TI</p>
+      <h2>Hay cosas que quiero<br><em>decirte con calma.</em></h2>
+      <div class="letter-grid">
+        <button class="letter-card" data-letter="0"><span class="letter-icon">✉</span><span class="letter-label">PARA CUALQUIER DÍA</span><strong>Cuando necesites una sonrisa</strong><small>Abrir cartita ↗</small></button>
+        <button class="letter-card" data-letter="1"><span class="letter-icon">♡</span><span class="letter-label">ALGO QUE QUIERO RECORDARTE</span><strong>Lo que me gusta de ti</strong><small>Abrir cartita ↗</small></button>
+        <button class="letter-card" data-letter="2"><span class="letter-icon">✧</span><span class="letter-label">UN PEQUEÑO DESEO</span><strong>Para nuestro futuro</strong><small>Abrir cartita ↗</small></button>
+      </div>
+    </section>
+
+
+    <section class="apology section" id="disculpas">
+      <div class="apology-wrap">
+        <p class="eyebrow">04 — ALGO QUE QUIERO DECIRTE</p>
+        <div class="apology-mark">♡</div>
+        <h2>No quiero pasar por alto<br><em>lo que te hizo sentir mal.</em></h2>
+        <p class="apology-lead">Hay algo que quiero decirte de corazón.</p>
+        <div class="apology-letter">
+          <p>Quiero pedirte perdón por lo que te dije. Aunque en ese momento lo haya dicho sin pensar o intentando bromear, entiendo que mis palabras te hicieron sentir mal, y no quiero minimizarlo ni buscar una excusa.</p>
+          <p>Me importa cómo te sientes y lamento haber sido yo quien te hizo pasar por ese momento. Sé que pedir disculpas no borra lo que pasó, pero sí quiero hacerme cargo y tener más cuidado con mis palabras.</p>
+          <p>No hice esto para presionarte a que me perdones ni para que tengas que sentirte bien de inmediato. Solo quería que supieras que lo lamento de verdad, que te quiero y que voy a intentar demostrarlo también con mis acciones.</p>
+          <p class="apology-sign">Con cariño,<br>yo. ♡</p>
+        </div>
+        <p class="apology-foot">Tómate el tiempo que necesites. Lo importante para mí es que sepas que te escucho.</p>
+      </div>
+    </section>
+
+    <section class="surprise section">
+      <div class="surprise-card">
+        <p class="eyebrow">05 — UNA ÚLTIMA COSITA</p>
+        <h2>¿Quieres descubrir<br><em>una sorpresa?</em></h2>
+        <p>Hay algo que dejé guardado especialmente para ti.</p>
+        <button class="button" id="surprise-button">Descubrir sorpresa ♡</button>
+        <div id="surprise-message" class="surprise-message hidden">Si pudiera volver a empezar esta historia, volvería a elegir conocerte. Gracias por ser parte de mis días. ♡</div>
+      </div>
+    </section>
+
+    <footer><span>Hecho con mucho cariño</span><b>♡</b><span>para ti</span></footer>
+  </main>
+
+  <div class="modal hidden" id="letter-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button class="close" id="close-modal" aria-label="Cerrar">×</button>
+      <p class="eyebrow">UNA CARTITA PARA TI</p>
+      <h2 id="modal-title">Para ti</h2>
+      <p id="modal-body"></p>
+      <span class="modal-heart">♡</span>
+    </div>
+  </div>
+
+  <audio id="song" src="assets/musica/nuestra-cancion.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
