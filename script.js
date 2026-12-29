@@ -1,5 +1,5 @@
 // CAMBIA estos datos por los tuyos antes de publicar.
-const PASSWORD = "Lylencita"; // Reemplázala por una palabra o fecha que solo ella conozca.
+const PASSWORD = "Lio"; // Reemplázala por una palabra o fecha que solo ella conozca.
 
 const letters = [
   {
