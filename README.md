@@ -55,3 +55,9 @@ Abre `index.html` en el navegador. Para una prueba local más cómoda, puedes us
 - Añade tu canción.
 - Prueba todos los botones desde el celular.
 - Recuerda que cualquier persona con el enlace puede abrir la página y que la contraseña visual no cifra ni protege los archivos.
+
+
+## Cierre galáctico
+Al final de la página, el botón **“Ver nuestro pequeño universo”** inicia una animación: las fotos de la galería orbitan hacia un agujero negro, se convierten en una explosión de partículas y forman un ramo floral de puntos luminosos con fuegos artificiales. Funciona en móvil y escritorio; no necesita librerías externas.
+
+Para que aparezcan sus recuerdos, reemplaza las imágenes de `assets/fotos/` manteniendo los nombres `recuerdo-1.jpg`, `recuerdo-2.jpg` y `recuerdo-3.jpg` (o actualiza los `src` en `index.html`).

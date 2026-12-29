@@ -69,6 +69,37 @@
       </div>
     </section>
 
+
+    <section class="gift-game section" id="juego">
+      <div class="gift-wrap">
+        <p class="eyebrow">UNA PEQUEÑA PAUSA</p>
+        <h2>Hay algo escondido<br><em>entre estas cajitas.</em></h2>
+        <p class="gift-intro">Elige una y descubre qué hay dentro. Pero no hagas trampa, ¿eh? 🤭</p>
+        <div class="gift-boxes" id="gift-boxes">
+          <button class="gift-choice" type="button" data-gift="0" aria-label="Abrir primera cajita"><span class="gift-emoji">🎁</span><span class="gift-ribbon"></span><small>Para ti</small></button>
+          <button class="gift-choice" type="button" data-gift="1" aria-label="Abrir segunda cajita"><span class="gift-emoji">🎁</span><span class="gift-ribbon"></span><small>Para ti</small></button>
+          <button class="gift-choice" type="button" data-gift="2" aria-label="Abrir tercera cajita"><span class="gift-emoji">🎁</span><span class="gift-ribbon"></span><small>Para ti</small></button>
+        </div>
+        <p class="gift-feedback" id="gift-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="date-quiz section" id="pregunta">
+      <div class="quiz-card">
+        <p class="eyebrow">ANTES DE SEGUIR...</p>
+        <h2>Una pregunta<br><em>para ver cuánto recuerdas.</em></h2>
+        <p class="quiz-question">¿Recuerdas cuándo comenzó nuestra relación?</p>
+        <div class="date-options" id="date-options">
+          <button class="date-option" type="button" data-answer="true">12/09/2026</button>
+          <button class="date-option" type="button">10/09/2026</button>
+          <button class="date-option" type="button">19/09/2026</button>
+          <button class="date-option" type="button">12/10/2026</button>
+        </div>
+        <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+        <button class="button hidden" id="quiz-continue" type="button">Continuar ♡</button>
+      </div>
+    </section>
+
     <section class="letters section" id="cartas">
       <p class="eyebrow">03 — UNAS PALABRAS PARA TI</p>
       <h2>Hay cosas que quiero<br><em>decirte con calma.</em></h2>
@@ -106,6 +137,15 @@
       </div>
     </section>
 
+    <section class="finale-invitation section" id="finale">
+      <div class="finale-card">
+        <p class="eyebrow">06 — HASTA EL INFINITO</p>
+        <h2>Y si pudiera guardar<br><em>todos nuestros recuerdos...</em></h2>
+        <p>Los convertiría en algo tan bonito como todo lo que hemos vivido.</p>
+        <button class="button" id="start-finale" type="button">Ver nuestro pequeño universo ✨</button>
+      </div>
+    </section>
+
     <footer><span>Hecho con mucho cariño</span><b>♡</b><span>para ti</span></footer>
   </main>
 
@@ -119,6 +159,11 @@
     </div>
   </div>
 
+  <div class="cosmos-overlay hidden" id="cosmos-overlay" aria-hidden="true">
+    <canvas id="cosmos-canvas"></canvas>
+    <div class="cosmos-caption" id="cosmos-caption">Todos nuestros recuerdos, en un mismo lugar. ♡</div>
+    <button class="cosmos-close" id="cosmos-close" type="button">Volver a nuestros recuerdos</button>
+  </div>
   <audio id="song" src="assets/musica/nuestra-cancion.mp3" loop preload="none"></audio>
   <script src="script.js"></script>
 </body>
