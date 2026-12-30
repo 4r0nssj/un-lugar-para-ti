@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="es">
 <head>
@@ -5,205 +6,689 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8eee9">
   <title>Un pequeño lugar para ti ♡</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
+
+  <!-- PANTALLA DE CONTRASEÑA -->
   <div class="gate" id="gate">
     <div class="gate-card">
       <div class="tiny-heart">♡</div>
+
       <p class="eyebrow">UN LUGAR HECHO PARA TI</p>
+
       <h1>Hola, bonita.</h1>
-      <p class="muted">Hay algo que quiero que veas.<br>Pero primero, una pequeña pregunta…</p>
+
+      <p class="muted">
+        Hay algo que quiero que veas.<br>
+        Pero primero, una pequeña pregunta…
+      </p>
+
       <form id="password-form">
         <label class="sr-only" for="password">Contraseña</label>
-        <input id="password" type="password" placeholder="Nuestra contraseña" autocomplete="off" required>
-        <button class="button" type="submit">Entrar <span>♡</span></button>
+
+        <input
+          id="password"
+          type="password"
+          placeholder="Nuestra contraseña"
+          autocomplete="off"
+          required
+        >
+
+        <button class="button" type="submit">
+          Entrar <span>♡</span>
+        </button>
+
         <p class="error" id="password-error" aria-live="polite"></p>
       </form>
+
       <p class="gate-foot">Hecho con cariño, solo para ti.</p>
     </div>
   </div>
 
+
+  <!-- CONTENIDO PRINCIPAL -->
   <main id="site" class="hidden">
+
+    <!-- NAVEGACIÓN -->
     <header class="topbar">
       <a class="brand" href="#inicio">para ti <span>♡</span></a>
+
       <nav>
         <a href="#historia">Nuestra historia</a>
         <a href="#fotos">Recuerdos</a>
         <a href="#cartas">Cartitas</a>
-        <a href="#disculpas">Algo importante</a>
       </nav>
-      <button class="music-button" id="music-button" aria-label="Reproducir música">♫ <span id="music-label">Nuestra canción</span></button>
+
+      <button
+        class="music-button"
+        id="music-button"
+        aria-label="Reproducir música"
+      >
+        ♫ <span id="music-label">Nuestra canción</span>
+      </button>
     </header>
 
+
+    <!-- PORTADA -->
     <section class="hero" id="inicio">
       <div class="hero-glow"></div>
+
       <p class="eyebrow">UN DETALLE PARA RECORDARTE</p>
-      <h1>De todas las casualidades,<br><em>me quedo contigo.</em></h1>
-      <p class="hero-copy">No sabía muy bien cómo guardar tantas cosas bonitas,<br>así que decidí hacerles un pequeño lugar.</p>
-      <a class="round-link" href="#historia" aria-label="Descubrir la página">↓</a>
+
+      <h1>
+        De todas las casualidades,<br>
+        <em>me quedo contigo.</em>
+      </h1>
+
+      <p class="hero-copy">
+        No sabía muy bien cómo guardar tantas cosas bonitas,<br>
+        así que decidí hacerles un pequeño lugar.
+      </p>
+
+      <a
+        class="round-link"
+        href="#historia"
+        aria-label="Descubrir la página"
+      >↓</a>
+
       <span class="hero-date">CON CARIÑO, SIEMPRE.</span>
     </section>
 
+
+    <!-- NUESTRA HISTORIA -->
     <section class="intro section" id="historia">
+
       <p class="eyebrow">01 — NUESTRA HISTORIA</p>
-      <h2>Un montón de pequeños momentos<br><em>que significan muchísimo.</em></h2>
+
+      <h2>
+        Un montón de pequeños momentos<br>
+        <em>que significan muchísimo.</em>
+      </h2>
+
       <div class="timeline">
-        <article class="moment"><span class="moment-dot"></span><p class="moment-date">EL COMIENZO</p><h3>Cuando todo empezó</h3><p>Aquí puedes contar cómo se conocieron o qué recuerdas de esos primeros días. Ese detalle que quizá parece pequeño, pero que para ti lo significa todo.</p></article>
-        <article class="moment"><span class="moment-dot"></span><p class="moment-date">UN RECUERDO FAVORITO</p><h3>Un día que guardo conmigo</h3><p>Escribe sobre una salida, una conversación, una risa o cualquier momento que te gustaría volver a vivir.</p></article>
-        <article class="moment"><span class="moment-dot"></span><p class="moment-date">HOY</p><h3>Y todavía quedan tantos momentos</h3><p>No sé qué nos espera más adelante, pero me gusta pensar que todavía tenemos muchas historias por escribir.</p></article>
+
+        <article class="moment">
+          <span class="moment-dot"></span>
+
+          <p class="moment-date">EL COMIENZO</p>
+
+          <h3>Cuando todo empezó</h3>
+
+          <p>
+            Nos conocimos en Navidad, cuando fuimos a la feria navideña.
+            Creo que al principio no nos llevamos taaaan bien, aunque
+            recuerdo que tú sí me caíste bien. Después tuvimos nuestra
+            primera salida a solas, fuimos al museo a ver la exposición
+            de mariposas, y ese día me di cuenta de lo bien que podríamos
+            llegar a llevarnos.
+          </p>
+        </article>
+
+
+        <article class="moment">
+          <span class="moment-dot"></span>
+
+          <p class="moment-date">ALGO QUE FUE CRECIENDO</p>
+
+          <h3>Un sentimiento inesperado</h3>
+
+          <p>
+            Después de eso pasaron muchas cosas y seguimos compartiendo
+            tiempo como amigos. Pero siempre había una pequeña sensación
+            que aparecía de vez en cuando, algo que me hacía pensar que
+            quizás me gustabas. Era casi como un escalofrío, una sensación
+            que llegaba y luego desaparecía, porque no quería arriesgar
+            nuestra amistad.
+          </p>
+
+          <p>
+            Hasta que llegó nuestro viaje a Valdivia. Fueron tres días
+            muy lindos, de esos que recuerdo con muchísimo cariño.
+            Lo pasé demasiado bien contigo y, mientras más tiempo
+            compartíamos, más confundido estaba con lo que sentía.
+            Hasta que finalmente me animé a acercarme y te di nuestro
+            primer beso.
+          </p>
+        </article>
+
+
+        <article class="moment">
+          <span class="moment-dot"></span>
+
+          <p class="moment-date">Y AQUÍ ESTAMOS</p>
+
+          <h3>Una historia que seguimos escribiendo</h3>
+
+          <p>
+            Después de ese momento comenzamos a acercarnos poco a poco,
+            dejando que las cosas sucedieran a su propio ritmo.
+          </p>
+
+          <p>
+            Y ahora, cuando miro hacia atrás, me gusta pensar en todo lo
+            que tuvo que pasar para llegar hasta aquí. Quién diría que
+            aquella primera vez en la feria navideña terminaría
+            convirtiéndose en una historia tan bonita, una que todavía
+            me emociona seguir escribiendo contigo.
+          </p>
+        </article>
+
       </div>
     </section>
 
+
+    <!-- GALERÍA DE FOTOGRAFÍAS -->
     <section class="gallery-section section" id="fotos">
+
       <p class="eyebrow">02 — PEDACITOS DE NOSOTROS</p>
-      <h2>Pequeños recuerdos,<br><em>grandes razones para sonreír.</em></h2>
-      <p class="section-note">Cambia estas imágenes por sus fotografías favoritas.</p>
-      
-<div class="gallery">
-  <figure>
-    <img src="assets/fotos/FIUC2777.JPG" alt="Nuestro recuerdo 1">
-    <figcaption>Ese día que no quiero olvidar.</figcaption>
-  </figure>
-  <figure>
-    <img src="assets/fotos/GSCF3719.JPG" alt="Nuestro recuerdo 2">
-    <figcaption>Contigo, hasta lo simple es especial.</figcaption>
-  </figure>
-  <figure>
-    <img src="assets/fotos/IMG_8264.JPG" alt="Nuestro recuerdo 3">
-    <figcaption>Uno de mis momentos favoritos.</figcaption>
-  </figure>
-  <figure>
-    <img src="assets/fotos/IMG_8313.JPG" alt="Nuestro recuerdo 4">
-    <figcaption>Un momento que guardo conmigo.</figcaption>
-  </figure>
-  <figure>
-    <img src="assets/fotos/IMG_8352.JPG" alt="Nuestro recuerdo 5">
-    <figcaption>Qué bonito coincidir contigo.</figcaption>
-  </figure>
-  <figure>
-    <img src="assets/fotos/IMG_8353.JPG" alt="Nuestro recuerdo 6">
-    <figcaption>Pequeños momentos, grandes recuerdos.</figcaption>
-  </figure>
-  <figure>
-    <img src="assets/fotos/IMG_8357.JPG" alt="Nuestro recuerdo 7">
-    <figcaption>Una sonrisa que quiero recordar.</figcaption>
-  </figure>
-  <figure>
-    <img src="assets/fotos/IMG_8441.JPG" alt="Nuestro recuerdo 8">
-    <figcaption>Otro pedacito de nosotros.</figcaption>
-  </figure>
-  <figure>
-    <img src="assets/fotos/VTPN7861.JPG" alt="Nuestro recuerdo 9">
-    <figcaption>Y los que todavía nos quedan.</figcaption>
-  </figure>
-  <figure>
-    <img src="assets/fotos/WIQI3320.JPG" alt="Nuestro recuerdo 10">
-    <figcaption>Contigo, siempre. ♡</figcaption>
-  </figure>
-</div>
 
+      <h2>
+        Pequeños recuerdos,<br>
+        <em>grandes razones para sonreír.</em>
+      </h2>
+
+      <p class="section-note">
+        Algunos momentos que me gusta guardar.
+      </p>
+
+      <div class="gallery">
+
+        <figure>
+          <img
+            src="assets/fotos/FIUC2777.JPG"
+            alt="Nuestra primera salida oficial"
+          >
+          <figcaption>
+            Nuestra primera salida siendo oficialmente nosotros.
+            Quizás fue una salida sencilla, pero para mí significó muchísimo.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="assets/fotos/GSCF3719.JPG"
+            alt="Nuestro día de lluvia"
+          >
+          <figcaption>
+            Fuimos a comer sushi burger y terminamos empapados por culpa
+            de la lluvia. (sdjgvfjs). A pesar de todo, me encanta esta
+            foto, porque es la única que tengo donde puedo guardar esa
+            carita bonita tuya. ♡
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="assets/fotos/IMG_8264.JPG"
+            alt="Nuestro paseo por Los Leones"
+          >
+          <figcaption>
+            Después de nuestra comida taiwanesa, seguimos paseando por
+            Los Leones, mirando tiendas y disfrutando de estar juntos.
+            Me gustan mucho esos momentos simples contigo. ♡
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="assets/fotos/IMG_8313.JPG"
+            alt="Nuestro helado de naranja"
+          >
+          <figcaption>
+            Fuimos a Grido porque tenía muchas ganas de comer helado
+            de naranja. A veces los mejores panoramas son simplemente
+            compartir contigo hasta mis antojitos más pequeños. ♡
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="assets/fotos/IMG_8352.JPG"
+            alt="Una fotografía caminando juntos"
+          >
+          <figcaption>
+            Una foto caminando juntos, aunque la cámara claramente
+            no estaba dando su mejor esfuerzo. (sdjgvfjs).
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="assets/fotos/IMG_8353.JPG"
+            alt="Otra fotografía de nuestra caminata"
+          >
+          <figcaption>
+            La misma caminata, pero esta vez con calidad premium.
+            Al menos una salió como corresponde.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="assets/fotos/IMG_8357.JPG"
+            alt="Un abrazo juntos"
+          >
+          <figcaption>
+            No recuerdo muy bien qué hicimos ese día, pero sí recuerdo
+            lo bonita que te veías abrazándome. Ojalá pudiera guardar
+            un poquito de esa sensación cada vez que me abrazas.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="assets/fotos/IMG_8441.JPG"
+            alt="Nuestro queque de plátano"
+          >
+          <figcaption>
+            Ese día hicimos un queque de plátano que quedó demasiado
+            bueno. Me gusta pensar que, además de cocinar algo rico,
+            también fuimos creando pequeños recuerdos juntos.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="assets/fotos/VTPN7861.JPG"
+            alt="Otro recuerdo de nuestra primera salida"
+          >
+          <figcaption>
+            Otro pedacito de aquella primera salida como pololos.
+            Parece que ese día nos dejó más recuerdos de los que imaginábamos.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="assets/fotos/WIQI3320.JPG"
+            alt="Nuestros llaveros de corazón"
+          >
+          <figcaption>
+            Nuestros llaveritos de corazón. Son muy lindos, aunque
+            demasiado frágiles, pero me encanta que tengamos algo
+            así que nos recuerde el uno al otro.
+          </figcaption>
+        </figure>
+
+      </div>
     </section>
 
 
+    <!-- MINIJUEGO DE LAS CAJITAS -->
     <section class="gift-game section" id="juego">
+
       <div class="gift-wrap">
+
         <p class="eyebrow">UNA PEQUEÑA PAUSA</p>
-        <h2>Hay algo escondido<br><em>entre estas cajitas.</em></h2>
-        <p class="gift-intro">Elige una y descubre qué hay dentro. Pero no hagas trampa, ¿eh? 🤭</p>
+
+        <h2>
+          Hay algo escondido<br>
+          <em>entre estas cajitas.</em>
+        </h2>
+
+        <p class="gift-intro">
+          Elige una y descubre qué hay dentro. Pero no hagas trampa, ¿eh? 🤭
+        </p>
+
         <div class="gift-boxes" id="gift-boxes">
-          <button class="gift-choice" type="button" data-gift="0" aria-label="Abrir primera cajita"><span class="gift-emoji">🎁</span><span class="gift-ribbon"></span><small>Para ti</small></button>
-          <button class="gift-choice" type="button" data-gift="1" aria-label="Abrir segunda cajita"><span class="gift-emoji">🎁</span><span class="gift-ribbon"></span><small>Para ti</small></button>
-          <button class="gift-choice" type="button" data-gift="2" aria-label="Abrir tercera cajita"><span class="gift-emoji">🎁</span><span class="gift-ribbon"></span><small>Para ti</small></button>
+
+          <button
+            class="gift-choice"
+            type="button"
+            data-gift="0"
+            aria-label="Abrir primera cajita"
+          >
+            <span class="gift-emoji">🎁</span>
+            <span class="gift-ribbon"></span>
+            <small>Para ti</small>
+          </button>
+
+          <button
+            class="gift-choice"
+            type="button"
+            data-gift="1"
+            aria-label="Abrir segunda cajita"
+          >
+            <span class="gift-emoji">🎁</span>
+            <span class="gift-ribbon"></span>
+            <small>Para ti</small>
+          </button>
+
+          <button
+            class="gift-choice"
+            type="button"
+            data-gift="2"
+            aria-label="Abrir tercera cajita"
+          >
+            <span class="gift-emoji">🎁</span>
+            <span class="gift-ribbon"></span>
+            <small>Para ti</small>
+          </button>
+
         </div>
-        <p class="gift-feedback" id="gift-feedback" aria-live="polite"></p>
+
+        <p
+          class="gift-feedback"
+          id="gift-feedback"
+          aria-live="polite"
+        ></p>
+
       </div>
     </section>
 
+
+    <!-- PREGUNTA -->
     <section class="date-quiz section" id="pregunta">
+
       <div class="quiz-card">
+
         <p class="eyebrow">ANTES DE SEGUIR...</p>
-        <h2>Una pregunta<br><em>para ver cuánto recuerdas.</em></h2>
-        <p class="quiz-question">¿Recuerdas cuándo comenzó nuestra relación?</p>
+
+        <h2>
+          Una pregunta<br>
+          <em>para ver cuánto recuerdas.</em>
+        </h2>
+
+        <p class="quiz-question">
+          ¿Recuerdas cuándo comenzó nuestra relación?
+        </p>
+
         <div class="date-options" id="date-options">
-          <button class="date-option" type="button" data-answer="true">12/09/2026</button>
-          <button class="date-option" type="button">10/09/2026</button>
-          <button class="date-option" type="button">19/09/2026</button>
-          <button class="date-option" type="button">12/10/2026</button>
+
+          <button
+            class="date-option"
+            type="button"
+            data-answer="true"
+          >12/09/2026</button>
+
+          <button
+            class="date-option"
+            type="button"
+          >10/09/2026</button>
+
+          <button
+            class="date-option"
+            type="button"
+          >19/09/2026</button>
+
+          <button
+            class="date-option"
+            type="button"
+          >12/10/2026</button>
+
         </div>
-        <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
-        <button class="button hidden" id="quiz-continue" type="button">Continuar ♡</button>
+
+        <p
+          class="quiz-feedback"
+          id="quiz-feedback"
+          aria-live="polite"
+        ></p>
+
+        <button
+          class="button hidden"
+          id="quiz-continue"
+          type="button"
+        >
+          Continuar ♡
+        </button>
+
       </div>
     </section>
 
+
+    <!-- CARTAS -->
     <section class="letters section" id="cartas">
+
       <p class="eyebrow">03 — UNAS PALABRAS PARA TI</p>
-      <h2>Hay cosas que quiero<br><em>decirte con calma.</em></h2>
+
+      <h2>
+        Hay cosas que quiero<br>
+        <em>decirte con calma.</em>
+      </h2>
+
       <div class="letter-grid">
-        <button class="letter-card" data-letter="0"><span class="letter-icon">✉</span><span class="letter-label">PARA CUALQUIER DÍA</span><strong>Cuando necesites una sonrisa</strong><small>Abrir cartita ↗</small></button>
-        <button class="letter-card" data-letter="1"><span class="letter-icon">♡</span><span class="letter-label">ALGO QUE QUIERO RECORDARTE</span><strong>Lo que me gusta de ti</strong><small>Abrir cartita ↗</small></button>
-        <button class="letter-card" data-letter="2"><span class="letter-icon">✧</span><span class="letter-label">UN PEQUEÑO DESEO</span><strong>Para nuestro futuro</strong><small>Abrir cartita ↗</small></button>
+
+        <button class="letter-card" data-letter="0">
+          <span class="letter-icon">✉</span>
+          <span class="letter-label">PARA CUALQUIER DÍA</span>
+          <strong>Cuando necesites una sonrisa</strong>
+          <small>Abrir cartita ↗</small>
+        </button>
+
+        <button class="letter-card" data-letter="1">
+          <span class="letter-icon">♡</span>
+          <span class="letter-label">ALGO QUE QUIERO RECORDARTE</span>
+          <strong>Lo que me gusta de ti</strong>
+          <small>Abrir cartita ↗</small>
+        </button>
+
+        <button class="letter-card" data-letter="2">
+          <span class="letter-icon">✧</span>
+          <span class="letter-label">UN PEQUEÑO DESEO</span>
+          <strong>Para nuestro futuro</strong>
+          <small>Abrir cartita ↗</small>
+        </button>
+
+      </div>
+
+
+      <!-- CARTA ESPECIAL EN SOBRE -->
+      <div class="special-letter-wrap">
+
+        <p class="eyebrow">UNA CARTA ESPECIAL</p>
+
+        <h2>
+          Hay algo que quiero<br>
+          <em>prometerte.</em>
+        </h2>
+
+        <p class="section-note">
+          Esta carta es diferente. Ábrela cuando quieras leerla.
+        </p>
+
+        <details class="special-letter">
+
+          <summary class="envelope">
+
+            <span class="envelope-back"></span>
+
+            <span class="envelope-paper">
+              <span>ℋ</span>
+            </span>
+
+            <span class="envelope-flap"></span>
+
+            <span class="envelope-front"></span>
+
+            <span class="envelope-seal">♡</span>
+
+            <span class="envelope-hint">
+              Abrir nuestra carta
+            </span>
+
+          </summary>
+
+
+          <!-- PERGAMINO -->
+          <article class="parchment">
+
+            <div class="parchment-content">
+
+              <p>
+                ℋ𝑜𝓎 𝓉𝑒 𝓅𝓇𝑜𝓂𝑒𝓉𝑜 𝓆𝓊𝑒, 𝒶𝓊𝓃𝓆𝓊𝑒 𝒶ú𝓃 𝓃𝑜 𝓈é 𝒽𝒶𝒸𝒾𝒶 𝒹ó𝓃𝒹𝑒 𝓃𝑜𝓈 𝓁𝓁𝑒𝓋𝒶𝓇á 𝓁𝒶 𝓋𝒾𝒹𝒶, 𝓆𝓊𝒾𝑒𝓇𝑜 𝒽𝒶𝒸𝑒𝓇 𝓁𝒶𝓈 𝒸𝑜𝓈𝒶𝓈 𝒷𝒾𝑒𝓃 𝒸𝑜𝓃𝓉𝒾𝑔𝑜. 𝒩𝑜 𝓅𝑜𝒹𝑒𝓂𝑜𝓈 𝒶𝓈𝑒𝑔𝓊𝓇𝒶𝓇 𝓆𝓊𝑒 𝓈𝒾𝑒𝓂𝓅𝓇𝑒 𝓉𝑒𝓃𝒹𝓇𝑒𝓂𝑜𝓈 𝒹í𝒶𝓈 𝒷𝓊𝑒𝓃𝑜𝓈, 𝓅𝑒𝓇𝑜 𝒾𝓃𝒸𝓁𝓊𝓈𝑜 𝑒𝓃 𝓁𝑜𝓈 𝒹í𝒶𝓈 𝓂𝒶𝓁𝑜𝓈, 𝓆𝓊𝒾𝑒𝓇𝑜 𝓆𝓊𝑒 𝑒𝓈𝓉é𝓈 𝒶𝒽í 𝒸𝑜𝓃𝓂𝒾𝑔𝑜. 𝒬𝓊𝒾𝑒𝓇𝑜 𝓆𝓊𝑒 𝓈𝑒𝓅𝒶𝓈 𝓆𝓊𝑒 𝓂𝒾𝓈 𝓈𝑒𝓃𝓉𝒾𝓂𝒾𝑒𝓃𝓉𝑜𝓈 𝒽𝒶𝒸𝒾𝒶 𝓉𝒾 𝓈𝑜𝓃 𝓈𝒾𝓃𝒸𝑒𝓇𝑜𝓈 𝓎 𝓆𝓊𝑒 𝓆𝓊𝒾𝑒𝓇𝑜 𝑒𝓈𝓉𝒶𝓇 𝒶 𝓉𝓊 𝓁𝒶𝒹𝑜 𝓈𝒾𝑒𝓂𝓅𝓇𝑒 𝓆𝓊𝑒 𝓂𝑒 𝓃𝑒𝒸𝑒𝓈𝒾𝓉𝑒𝓈.
+              </p>
+
+              <p>
+                𝒟𝑒𝓈𝒹𝑒 𝓆𝓊𝑒 𝓉𝑒 𝒸𝑜𝓃𝑜𝒸í, 𝓉𝑜𝒹𝑜𝓈 𝓁𝑜𝓈 𝒹í𝒶𝓈 𝓈𝑜𝓂𝒷𝓇í𝑜𝓈 𝓅𝒶𝓇𝑒𝒸𝑒𝓃 𝒷𝓇𝒾𝓁𝓁𝒶𝓇 𝓊𝓃 𝓅𝑜𝓆𝓊𝒾𝓉𝑜 𝓂á𝓈. 𝒬𝓊𝒾𝑒𝓇𝑜 𝓈𝑒𝑔𝓊𝒾𝓇 𝒸𝑜𝓃𝑜𝒸𝒾é𝓃𝒹𝑜𝓉𝑒 𝓎 𝓈𝑒𝑔𝓊𝒾𝓇 𝒹𝑒𝓈𝒸𝓊𝒷𝓇𝒾𝑒𝓃𝒹𝑜 𝓉𝑜𝒹𝒶𝓈 𝑒𝓈𝒶𝓈 𝒸𝑜𝓈𝒶𝓈 𝓆𝓊𝑒 𝓃𝒾 𝓉ú 𝓂𝒾𝓈𝓂𝒶 𝓃𝑜𝓉𝒶𝓈 𝒹𝑒 𝓉𝒾, 𝓅𝑒𝓇𝑜 𝓆𝓊𝑒 𝓎𝑜 𝓈í. 𝒬𝓊𝒾𝑒𝓇𝑜 𝓈𝑒𝑔𝓊𝒾𝓇 𝓂𝒾𝓇á𝓃𝒹𝑜𝓉𝑒 𝓂𝒾𝑒𝓃𝓉𝓇𝒶𝓈 𝓃𝑜 𝓉𝑒 𝒹𝒶𝓈 𝒸𝓊𝑒𝓃𝓉𝒶 𝓎 𝓈𝑒𝑔𝓊𝒾𝓇 𝓅𝑒𝓃𝓈𝒶𝓃𝒹𝑜 𝑒𝓃 𝓁𝑜 𝓁𝒾𝓃𝒹𝒶 𝓆𝓊𝑒 𝑒𝓇𝑒𝓈. 𝒬𝓊𝒾𝑒𝓇𝑜 𝓈𝑒𝑔𝓊𝒾𝓇 𝒶𝓅𝑜𝓎á𝓃𝒹𝑜𝓉𝑒 𝓎 𝒽𝒶𝒸𝒾é𝓃𝒹𝑜𝓉𝑒 𝓈𝒶𝒷𝑒𝓇 𝓁𝑜 𝒾𝓃𝓉𝑒𝓁𝒾𝑔𝑒𝓃𝓉𝑒 𝓆𝓊𝑒 𝑒𝓇𝑒𝓈 𝓎 𝓁𝑜 𝓂𝓊𝒸𝒽𝑜 𝓆𝓊𝑒 𝓉𝑒 𝑒𝓈𝒻𝓊𝑒𝓇𝓏𝒶𝓈, 𝒾𝓃𝒸𝓁𝓊𝓈𝑜 𝒸𝓊𝒶𝓃𝒹𝑜 𝓁𝑜𝓈 𝒹𝑒𝓂á𝓈 𝓃𝑜 𝓁𝑜 𝓃𝑜𝓉𝒶𝓃.
+              </p>
+
+              <p>
+                𝒜 𝓋𝑒𝒸𝑒𝓈 𝓅𝒾𝑒𝓃𝓈𝑜 𝑒𝓃 𝓉𝑜𝒹𝑜 𝓁𝑜 𝓆𝓊𝑒 𝓃𝑜𝓈 𝓆𝓊𝑒𝒹𝒶 𝓅𝑜𝓇 𝓇𝑒𝒸𝑜𝓇𝓇𝑒𝓇 𝓎 𝓋𝒾𝓋𝒾𝓇, 𝓎 𝓂𝑒 𝑒𝓂𝑜𝒸𝒾𝑜𝓃𝒶 𝒾𝓂𝒶𝑔𝒾𝓃𝒶𝓇 𝒸𝓊á𝓃𝓉𝑜𝓈 𝒷𝓊𝑒𝓃𝑜𝓈 𝓇𝑒𝒸𝓊𝑒𝓇𝒹𝑜𝓈 𝓉𝑜𝒹𝒶𝓋í𝒶 𝓃𝑜𝓈 𝑒𝓈𝓅𝑒𝓇𝒶𝓃. 𝒮𝑜𝓁𝑜 𝓈é 𝓆𝓊𝑒 𝓆𝓊𝒾𝑒𝓇𝑜 𝓆𝓊𝑒 𝓉𝑜𝒹𝑜 𝑒𝓈𝑜 𝓈𝑒𝒶 𝒿𝓊𝓃𝓉𝑜 𝒶 𝓉𝒾.
+              </p>
+
+              <p>
+                ℰ𝓈𝓅𝑒𝓇𝑜 𝓆𝓊𝑒 𝑒𝓈𝓉𝒶 𝓈𝑒𝒶 𝓁𝒶 𝓅𝓇𝒾𝓂𝑒𝓇𝒶 𝒹𝑒 𝓂𝓊𝒸𝒽𝒶𝓈 𝒸𝒶𝓇𝓉𝒶𝓈.
+              </p>
+
+              <p>
+                𝒯𝑒𝒶𝓂𝑜.
+              </p>
+
+            </div>
+
+            <div class="parchment-sign">♡</div>
+
+          </article>
+
+        </details>
+
       </div>
     </section>
 
 
-    <section class="apology section" id="disculpas">
-      <div class="apology-wrap">
-        <p class="eyebrow">04 — ALGO QUE QUIERO DECIRTE</p>
-        <div class="apology-mark">♡</div>
-        <h2>No quiero pasar por alto<br><em>lo que te hizo sentir mal.</em></h2>
-        <p class="apology-lead">Hay algo que quiero decirte de corazón.</p>
-        <div class="apology-letter">
-          <p>Quiero pedirte perdón por lo que te dije. Aunque en ese momento lo haya dicho sin pensar o intentando bromear, entiendo que mis palabras te hicieron sentir mal, y no quiero minimizarlo ni buscar una excusa.</p>
-          <p>Me importa cómo te sientes y lamento haber sido yo quien te hizo pasar por ese momento. Sé que pedir disculpas no borra lo que pasó, pero sí quiero hacerme cargo y tener más cuidado con mis palabras.</p>
-          <p>No hice esto para presionarte a que me perdones ni para que tengas que sentirte bien de inmediato. Solo quería que supieras que lo lamento de verdad, que te quiero y que voy a intentar demostrarlo también con mis acciones.</p>
-          <p class="apology-sign">Con cariño,<br>yo. ♡</p>
-        </div>
-        <p class="apology-foot">Tómate el tiempo que necesites. Lo importante para mí es que sepas que te escucho.</p>
-      </div>
-    </section>
-
+    <!-- SORPRESA -->
     <section class="surprise section">
+
       <div class="surprise-card">
-        <p class="eyebrow">05 — UNA ÚLTIMA COSITA</p>
-        <h2>¿Quieres descubrir<br><em>una sorpresa?</em></h2>
-        <p>Hay algo que dejé guardado especialmente para ti.</p>
-        <button class="button" id="surprise-button">Descubrir sorpresa ♡</button>
-        <div id="surprise-message" class="surprise-message hidden">Si pudiera volver a empezar esta historia, volvería a elegir conocerte. Gracias por ser parte de mis días. ♡</div>
+
+        <p class="eyebrow">04 — UNA ÚLTIMA COSITA</p>
+
+        <h2>
+          ¿Quieres descubrir<br>
+          <em>una sorpresa?</em>
+        </h2>
+
+        <p>
+          Hay algo que dejé guardado especialmente para ti.
+        </p>
+
+        <button class="button" id="surprise-button">
+          Descubrir sorpresa ♡
+        </button>
+
+        <div
+          id="surprise-message"
+          class="surprise-message hidden"
+        >
+          Si pudiera volver a empezar esta historia, volvería a elegir
+          conocerte. Gracias por ser parte de mis días. ♡
+        </div>
+
       </div>
     </section>
 
+
+    <!-- FINAL GALÁCTICO -->
     <section class="finale-invitation section" id="finale">
+
       <div class="finale-card">
-        <p class="eyebrow">06 — HASTA EL INFINITO</p>
-        <h2>Y si pudiera guardar<br><em>todos nuestros recuerdos...</em></h2>
-        <p>Los convertiría en algo tan bonito como todo lo que hemos vivido.</p>
-        <button class="button" id="start-finale" type="button">Ver nuestro pequeño universo ✨</button>
+
+        <p class="eyebrow">05 — HASTA EL INFINITO</p>
+
+        <h2>
+          Y si pudiera guardar<br>
+          <em>todos nuestros recuerdos...</em>
+        </h2>
+
+        <p>
+          Los convertiría en algo tan bonito como todo lo que hemos vivido.
+        </p>
+
+        <button
+          class="button"
+          id="start-finale"
+          type="button"
+        >
+          Ver nuestro pequeño universo ✨
+        </button>
+
       </div>
     </section>
 
-    <footer><span>Hecho con mucho cariño</span><b>♡</b><span>para ti</span></footer>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+      <span>Hecho con mucho cariño</span>
+      <b>♡</b>
+      <span>para ti</span>
+    </footer>
+
   </main>
 
-  <div class="modal hidden" id="letter-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+
+  <!-- MODAL DE LAS TRES CARTAS -->
+  <div
+    class="modal hidden"
+    id="letter-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+
     <div class="modal-card">
-      <button class="close" id="close-modal" aria-label="Cerrar">×</button>
+
+      <button
+        class="close"
+        id="close-modal"
+        aria-label="Cerrar"
+      >×</button>
+
       <p class="eyebrow">UNA CARTITA PARA TI</p>
+
       <h2 id="modal-title">Para ti</h2>
+
       <p id="modal-body"></p>
+
       <span class="modal-heart">♡</span>
+
     </div>
   </div>
 
-  <div class="cosmos-overlay hidden" id="cosmos-overlay" aria-hidden="true">
+
+  <!-- ANIMACIÓN GALÁCTICA -->
+  <div
+    class="cosmos-overlay hidden"
+    id="cosmos-overlay"
+    aria-hidden="true"
+  >
+
     <canvas id="cosmos-canvas"></canvas>
-    <div class="cosmos-caption" id="cosmos-caption">Todos nuestros recuerdos, en un mismo lugar. ♡</div>
-    <button class="cosmos-close" id="cosmos-close" type="button">Volver a nuestros recuerdos</button>
+
+    <div
+      class="cosmos-caption"
+      id="cosmos-caption"
+    >
+      Todos nuestros recuerdos, en un mismo lugar. ♡
+    </div>
+
+    <button
+      class="cosmos-close"
+      id="cosmos-close"
+      type="button"
+    >
+      Volver a nuestros recuerdos
+    </button>
+
   </div>
-  <audio id="song" src="assets/musica/Sign%20of%20the%20times.mp3" loop preload="none"></audio>
+
+
+  <!-- MÚSICA -->
+  <audio
+    id="song"
+    src="assets/musica/Sign%20of%20the%20times.mp3"
+    loop
+    preload="none"
+  ></audio>
+
   <script src="script.js"></script>
+
 </body>
 </html>
